@@ -109,18 +109,4 @@ cd backend && npm test
 - Login for the command line tool: anyone who can write to the storage folder or bucket can push
 - The S3 option has not been tested against a real bucket
 
-## Credits
 
-Based on [CODEVAULT by Alok Kumar](https://github.com/Alokkumar-design/CODEVAULT), released under the MIT License, which builds on the [GitHub project](https://github.com/apna-college/Github) from Apna College's Delta course.
-
-Changes in this version:
-
-- Replaced the demo data with real accounts, stars, issues and activity
-- Wrong passwords are rejected, and private repositories stay private
-- Rewrote the command line tool: folders keep their structure, and each commit holds a full snapshot
-- Pushed commits and files can be viewed on the website
-- Works without an AWS account
-
-## License
-
-[MIT](./LICENSE)
